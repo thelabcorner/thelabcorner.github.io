@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Decarboxulator moved permanently to https://dcxr.thedabcorner.site/;
-       its canonical URLs are published in that origin's own sitemap.
-       Keep only live, independently hosted GitHub Pages content here. -->
   <url>
     <loc>https://thelabcorner.github.io/apollonian-gasket/</loc>
   </url>
